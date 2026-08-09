@@ -67,11 +67,14 @@ SkyWatch 2025 is fully responsive and optimized for:
 ## 🔑 API Key Setup
 
 To use this app, sign up at [OpenWeatherMap](https://openweathermap.org/api) and get your API key.  
-Then create a `.env` file in the root folder of your project and add:
+Then create a `.env.local` file in the root folder of your project and add:
 
 ```env
-VITE_WEATHER_API_KEY=your_api_key_here
+WEATHER_API_KEY=your_api_key_here
 ```
+
+> ⚠️ Do not expose the API key in frontend code.  
+> The app now uses a Vite server proxy (`/api/weather` and `/api/forecast`) so the key stays server-side.
 
 ---
 
