@@ -37,6 +37,12 @@ SkyWatch 2025 is fully responsive and optimized for:
 
 ![Mobile View](./mobile.png)
 
+**Demo video:**
+
+<a href="https://portfoliobob.netlify.app/projects/weather/demo.mp4"><img src="https://portfoliobob.netlify.app/projects/weather/poster.webp" alt="Demo video" width="100%"></a>
+
+<sub>▶ Click the image to watch the demo · live: <a href="https://skywatch2025.netlify.app/">skywatch2025.netlify.app</a></sub>
+
 ---
 
 ## ⚙️ Installation & Usage
